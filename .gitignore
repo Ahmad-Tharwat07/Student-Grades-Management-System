@@ -1,0 +1,9 @@
+bin/
+obj/
+
+.vs/
+.vscode/
+.ionide/
+*.user
+
+students.txt
